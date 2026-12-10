@@ -1,0 +1,6 @@
+{
+  "name": "Kamvox Studio",
+  "description": "Natural Khmer text-to-speech and reference voice matching studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
